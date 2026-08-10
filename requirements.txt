@@ -1,0 +1,36 @@
+# core Framework
+langchain
+langchain-community
+langchain-core
+
+
+# Hugging face
+langchain-huggingface
+transformers
+sentence-transformers
+Huggingface-hub
+accelerate
+
+# Vector Database
+chromadb
+langchain-chroma
+
+# LLM Backend
+torch
+
+# PDF Loader
+pypdf
+
+# Frontend
+streamlit
+
+# Environment Variables
+python-dotenv
+
+# Tokenizer
+tiktoken
+
+# Utilities
+numpy
+pandas 
+
